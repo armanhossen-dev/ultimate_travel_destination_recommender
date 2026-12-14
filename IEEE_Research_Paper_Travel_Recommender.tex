@@ -1,0 +1,137 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+
+\begin{document}
+
+\title{A Multi-Source Time-Aware Hybrid Travel Destination Recommendation System}
+
+\author{
+\IEEEauthorblockN{Md. Arman Hossen Ripon}
+\IEEEauthorblockA{\textit{Dept. of Computer Science \& Engineering} \\
+\textit{Daffodil International University}\\
+Dhaka, Bangladesh \\
+ID: 241-15-883}
+\and
+\IEEEauthorblockN{Abdullah Al Rafi}
+\IEEEauthorblockA{\textit{Dept. of Computer Science \& Engineering} \\
+\textit{Daffodil International University}\\
+Dhaka, Bangladesh \\
+ID: 241-15-212}
+}
+
+\maketitle
+
+\begin{abstract}
+Conventional travel recommendation portals rely heavily on static popularity rankings, overlooking temporal seasonality, budget constraints, and heterogeneous data silos. In this paper, we present a unified, time-aware hybrid travel destination recommendation framework that harmonizes three distinct public datasets—global trip logs (\textit{Travel details dataset.csv}, 139 trips), an Indonesian tourism ecosystem (\textit{tourism\_with\_id.csv}, 437 attractions; \textit{tourism\_rating.csv}, 10,000 ratings across 300 users), and an Indian city guide (\textit{holidify.csv}, 71 destinations)—into a single 545-destination catalog. We evaluate three complementary modeling paradigms: (i) a time-aware multi-factor scorer ($M1$) and cyclical $k$-nearest neighbors ($M2$) under a strict chronological holdout ($n=30$ test trips), (ii) collaborative filtering baselines including TruncatedSVD and Item-KNN on 10,000 user-place ratings, and (iii) a unified TF-IDF + seasonality + budget hybrid engine. Empirical results demonstrate that incorporating travel month raises Hit@5 from $0.2333$ (global popularity $B0$) to $0.4333$ ($B1$) and $0.4000$ ($M1b$ tuned), while revealing that pure collaborative filtering underperforms global mean ($\text{RMSE}=1.3934$) on near-uniform rating matrices, underscoring the necessity of content-seasonal hybridization.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Travel Recommendation, Time-Aware Filtering, Hybrid Recommender Systems, TF-IDF, Collaborative Filtering, Temporal Evaluation.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Personalized travel destination recommendation is a multi-constraint decision problem governed by seasonality, budget, trip duration, and traveler preferences. Most introductory tourism recommenders operate on a single isolated dataset, limiting either geographic breadth or semantic richness. For example, transactional trip logs capture real expenditure and travel dates but lack descriptive text, whereas regional point-of-interest (POI) catalogs provide rich descriptions and user ratings without multi-year temporal trip trajectories.
+
+To bridge this gap, we construct an end-to-end data science pipeline that unifies six CSV tables from three public archives into a normalized 545-destination catalog (\textit{unified\_destinations.csv}) and benchmarks temporal, collaborative, and hybrid recommendation models.
+
+\section{Dataset Synthesis and Harmonization}
+Our unified catalog integrates three heterogeneous sources:
+\begin{enumerate}
+    \item \textbf{Global Trips (\textit{Travel details dataset.csv}):} 139 international trip records (136 valid after cleaning; 125 with canonical destinations spanning June 2021 to May 2025). Median total cost (accommodation + transportation) is 1,400 dataset units, and median duration is 7 days. Aggregating yields 37 canonical city-country profiles.
+    \item \textbf{Indonesia Tourism Ecosystem:} 437 attractions across five cities (Yogyakarta, Bandung, Jakarta, Semarang, Surabaya) in \textit{tourism\_with\_id.csv}, paired with 10,000 ratings from 300 users (ages 18--40) in \textit{tourism\_rating.csv} and 100 tour packages in \textit{package\_tourism.csv}. Indonesian category labels are translated to English and IDR entry fees are converted to USD ($1\text{ USD} \approx 15,500\text{ IDR}$).
+    \item \textbf{Holidify India Guide (\textit{holidify.csv}):} 71 Indian cities with ratings, long editorial descriptions, and free-text \textit{Best Time to visit} windows parsed into 12-dimensional monthly seasonality vectors.
+\end{enumerate}
+
+\begin{table}[htbp]
+\caption{Unified Multi-Source Destination Catalog Summary}
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Source Tier} & \textbf{Count} & \textbf{Avg Rating} & \textbf{Med. Cost} & \textbf{Med. Days} \\
+\midrule
+Global\_Trips & 37 & 0.742 & \$1,300.00 & 7.0 \\
+Indonesia\_Tourism & 437 & 0.889 & \$45.32 & 1.0 \\
+Holidify\_India & 71 & 0.890 & \$250.00 & 4.0 \\
+\midrule
+\textbf{Total Unified} & \textbf{545} & \textbf{0.879} & -- & -- \\
+\bottomrule
+\end{tabular}
+\label{tab:catalog}
+\end{center}
+\end{table}
+
+Spearman rank correlation analysis on the cleaned global trips indicates a statistically significant positive correlation between traveler age and total trip cost ($\rho = 0.1928, p = 0.0245$), whereas trip duration exhibits no significant monotonic relationship with total cost ($\rho = -0.0522, p = 0.5462$).
+
+\section{Methodology}
+\subsection{Time-Aware Multi-Factor Scorer ($M1$) and Trip $k$-NN ($M2$)}
+For a user query $u = (m, c, d, a)$ specifying travel month $m$, budget $c$, duration $d$, and age $a$, model $M1$ scores each candidate destination $j$ as:
+\begin{equation}
+S_{M1}(u, j) = w_s S_{\text{seas}}(m, j) + w_p S_{\text{pop}}(j) + w_c S_{\text{cost}} + w_d S_{\text{dur}} + w_a S_{\text{age}}
+\end{equation}
+where $S_{\text{seas}}(m, j)$ is the Laplace-smoothed monthly destination probability $P(j \mid m)$ normalized by the monthly maximum, and continuous fit terms use exponential IQR decay $\exp(-|x_u - \text{med}(x_j)| / \text{IQR}_{\text{train}})$. Model $M1a$ uses \textit{a priori} weights $(0.30, 0.20, 0.30, 0.10, 0.10)$, while $M1b$ uses tuned weights $(0.35, 0.25, 0.20, 0.10, 0.10)$. Model $M2$ applies Euclidean $k$-NN ($k=15$) over cyclical month encodings $(\sin\theta_m, \cos\theta_m)$, $\log(1+c)$, duration, and age.
+
+\subsection{Collaborative Filtering on Indonesia Ratings}
+On the $300 \times 437$ user-item matrix, we evaluate Global Mean ($CF0$), Item Mean ($CF1$), User-Centered Item-KNN ($CF2$, $k=15$ cosine similarity), and TruncatedSVD ($CF3$, $k=20$ latent factors) using an 80/20 user-stratified split.
+
+\subsection{Unified Hybrid Recommender}
+Across all 545 destinations, we construct a TF-IDF matrix (3,000 max features, 1--2 $n$-grams) over concatenated metadata and descriptions, and rank destinations via:
+\begin{equation}
+S_{\text{Hybrid}}(q, j) = 0.35\,\text{Sim}_{\text{TF-IDF}} + 0.25\,S_{\text{seas}} + 0.20\,S_{\text{cost}} + 0.20\,Q_j
+\end{equation}
+where $Q_j = 0.6\,\text{rating\_norm}_j + 0.4\,\text{popularity\_norm}_j$.
+
+\section{Experimental Results}
+\subsection{Global Temporal Evaluation}
+We sort global trips chronologically and hold out the latest $n=30$ trips as the test set, evaluating against 15 candidate destinations appearing at least twice in the training window. Table~\ref{tab:global_eval} reports Hit@5 with 1,000-sample bootstrap 95\% confidence intervals, Precision@5, MRR, NDCG@5, and Coverage@5.
+
+\begin{table}[htbp]
+\caption{Global Temporal Holdout Evaluation ($n=30$ Test Trips)}
+\begin{center}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Method} & \textbf{Hit@5 [95\% CI]} & \textbf{MRR} & \textbf{NDCG@5} & \textbf{Cov@5} \\
+\midrule
+$B0$ Global Pop. & 0.2333 [0.10, 0.40] & 0.0828 & 0.1189 & 0.3333 \\
+$B1$ Month Pop. & \textbf{0.4333} [0.27, 0.63] & \textbf{0.2394} & \textbf{0.2872} & \textbf{1.0000} \\
+$M1a$ (a priori) & 0.3667 [0.20, 0.53] & 0.2289 & 0.2626 & 0.9333 \\
+$M1b$ (tuned) & 0.4000 [0.23, 0.57] & 0.2272 & 0.2699 & 0.8667 \\
+$M2$ $k$-NN & 0.3333 [0.17, 0.50] & 0.1606 & 0.2032 & 0.9333 \\
+\bottomrule
+\end{tabular}
+\label{tab:global_eval}
+\end{center}
+\end{table}
+
+Time-aware models substantially outperform static popularity ($B0$ Hit@5 = 0.2333), with $B1$ achieving 0.4333 (+85.7\% relative gain) and $M1b$ achieving 0.4000 (+71.4\%) while preserving cost and demographic personalization.
+
+\subsection{Indonesia Collaborative Filtering Benchmark}
+On the 2,000-rating test split, $CF0$ Global Mean achieves $\text{RMSE}=1.3934$ ($\text{MAE}=1.1940$), outperforming $CF3$ SVD ($\text{RMSE}=1.4212$), $CF1$ Item Mean ($\text{RMSE}=1.4451$), and $CF2$ Item-KNN ($\text{RMSE}=1.5831$). Inspection confirms that \textit{tourism\_rating.csv} exhibits a near-uniform rating distribution across $\{1,2,3,4,5\}$ ($\approx 2,000$ per bin), meaning latent factor models overfit noise—validating our shift toward content-seasonal hybridization.
+
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=\columnwidth]{ultimate_outputs/figures/fig3_model_evaluation.png}}
+\caption{Model evaluation across (A) Global Temporal Holdout ($n=30$) and (B) Indonesia Collaborative Filtering (10,000 ratings).}
+\label{fig:eval}
+\end{figure}
+
+\subsection{Qualitative Hybrid Scenarios}
+Testing the unified hybrid engine on three realistic queries yields coherent cross-source rankings: (1) \textit{Winter Cultural (Dec, \$1,500)} surfaces Jaipur (0.7193), Varanasi (0.6864), and Museum Nasional Jakarta (0.6636); (2) \textit{Summer Beach \& Nature (Jul, \$600)} ranks Neil Island (0.5781) and Alleppey (0.5287); and (3) \textit{Autumn Mountain Retreat (Oct, \$300)} ranks Shimla (0.9378), Manali (0.9102), and Dalhousie (0.8140).
+
+\section{Limitations and Future Work}
+Key limitations include the small temporal test sample ($n=30$) yielding wide bootstrap confidence intervals, undocumented currency units in the global trip log with cost-scale drift in late records ($\text{Trip ID} \ge 129$), and near-uniform synthetic ratings in the Indonesia interaction matrix. Future work will incorporate multilingual transformer embeddings, live flight/hotel pricing APIs, and contextual bandit feedback loops.
+
+\section{Conclusion}
+We presented a unified, time-aware hybrid travel recommendation system integrating 545 destinations across three public datasets. Temporal evaluation confirms that seasonal signals nearly double Hit@5 over static popularity, while CF benchmarking demonstrates why content-based and seasonal hybridization is essential when explicit user ratings lack strong collaborative structure.
+
+\begin{thebibliography}{00}
+\bibitem{b1} F. Ricci, L. Rokach, and B. Shapira, \textit{Recommender Systems Handbook}, 2nd ed. Springer, 2015.
+\bibitem{b2} Y. Koren, R. Bell, and C. Volinsky, ``Matrix factorization techniques for recommender systems,'' \textit{Computer}, vol. 42, no. 8, pp. 30--37, 2009.
+\bibitem{b3} R. Burke, ``Hybrid recommender systems: Survey and experiments,'' \textit{User Modeling and User-Adapted Interaction}, vol. 12, no. 4, pp. 331--370, 2002.
+\bibitem{b4} J. Borr\`as, A. Moreno, and A. Valls, ``Intelligent tourism recommender systems: A survey,'' \textit{Expert Systems with Applications}, vol. 41, no. 16, pp. 7370--7389, 2014.
+\end{thebibliography}
+
+\end{document}

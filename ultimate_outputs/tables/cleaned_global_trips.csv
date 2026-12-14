@@ -1,0 +1,137 @@
+Trip ID,Destination,Start date,End date,Duration (days),Traveler name,Traveler age,Traveler gender,Traveler nationality,Accommodation type,Accommodation cost,Transportation type,Transportation cost,acc_cost,tr_cost,total_cost,start_dt,end_dt,duration,age,start_year,start_month,canon_dest,city,country
+1,"London, UK",5/1/2023,5/8/2023,7.0,John Smith,35.0,Male,American,Hotel,1200,Flight,600,1200.0,600.0,1800.0,2023-05-01,2023-05-08,7.0,35.0,2023,5,"London, UK",London,UK
+2,"Phuket, Thailand",6/15/2023,6/20/2023,5.0,Jane Doe,28.0,Female,Canadian,Resort,800,Flight,500,800.0,500.0,1300.0,2023-06-15,2023-06-20,5.0,28.0,2023,6,"Phuket, Thailand",Phuket,Thailand
+3,"Bali, Indonesia",7/1/2023,7/8/2023,7.0,David Lee,45.0,Male,Korean,Villa,1000,Flight,700,1000.0,700.0,1700.0,2023-07-01,2023-07-08,7.0,45.0,2023,7,"Bali, Indonesia",Bali,Indonesia
+4,"New York, USA",8/15/2023,8/29/2023,14.0,Sarah Johnson,29.0,Female,British,Hotel,2000,Flight,1000,2000.0,1000.0,3000.0,2023-08-15,2023-08-29,14.0,29.0,2023,8,"New York, USA",New York,USA
+5,"Tokyo, Japan",9/10/2023,9/17/2023,7.0,Kim Nguyen,26.0,Female,Vietnamese,Airbnb,700,Train,200,700.0,200.0,900.0,2023-09-10,2023-09-17,7.0,26.0,2023,9,"Tokyo, Japan",Tokyo,Japan
+6,"Paris, France",10/5/2023,10/10/2023,5.0,Michael Brown,42.0,Male,American,Hotel,1500,Flight,800,1500.0,800.0,2300.0,2023-10-05,2023-10-10,5.0,42.0,2023,10,"Paris, France",Paris,France
+7,"Sydney, Australia",11/20/2023,11/30/2023,10.0,Emily Davis,33.0,Female,Australian,Hostel,500,Flight,1200,500.0,1200.0,1700.0,2023-11-20,2023-11-30,10.0,33.0,2023,11,"Sydney, Australia",Sydney,Australia
+8,"Rio de Janeiro, Brazil",1/5/2024,1/12/2024,7.0,Lucas Santos,25.0,Male,Brazilian,Airbnb,900,Flight,600,900.0,600.0,1500.0,2024-01-05,2024-01-12,7.0,25.0,2024,1,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil
+9,"Amsterdam, Netherlands",2/14/2024,2/21/2024,7.0,Laura Janssen,31.0,Female,Dutch,Hotel,1200,Train,200,1200.0,200.0,1400.0,2024-02-14,2024-02-21,7.0,31.0,2024,2,"Amsterdam, Netherlands",Amsterdam,Netherlands
+10,"Dubai, United Arab Emirates",3/10/2024,3/17/2024,7.0,Mohammed Ali,39.0,Male,Emirati,Resort,2500,Flight,800,2500.0,800.0,3300.0,2024-03-10,2024-03-17,7.0,39.0,2024,3,"Dubai, UAE",Dubai,UAE
+11,"Cancun, Mexico",4/1/2024,4/8/2024,7.0,Ana Hernandez,27.0,Female,Mexican,Hotel,1000,Flight,500,1000.0,500.0,1500.0,2024-04-01,2024-04-08,7.0,27.0,2024,4,"Cancun, Mexico",Cancun,Mexico
+12,"Barcelona, Spain",5/15/2024,5/22/2024,7.0,Carlos Garcia,36.0,Male,Spanish,Airbnb,800,Train,100,800.0,100.0,900.0,2024-05-15,2024-05-22,7.0,36.0,2024,5,"Barcelona, Spain",Barcelona,Spain
+13,"Honolulu, Hawaii",6/10/2024,6/18/2024,8.0,Lily Wong,29.0,Female,Chinese,Resort,3000,Flight,1200,3000.0,1200.0,4200.0,2024-06-10,2024-06-18,8.0,29.0,2024,6,"Honolulu, USA",Honolulu,USA
+14,"Berlin, Germany",7/1/2024,7/10/2024,9.0,Hans Mueller,48.0,Male,German,Hotel,1400,Flight,700,1400.0,700.0,2100.0,2024-07-01,2024-07-10,9.0,48.0,2024,7,"Berlin, Germany",Berlin,Germany
+15,"Marrakech, Morocco",8/20/2024,8/27/2024,7.0,Fatima Khouri,26.0,Female,Moroccan,Riad,600,Flight,400,600.0,400.0,1000.0,2024-08-20,2024-08-27,7.0,26.0,2024,8,"Marrakech, Morocco",Marrakech,Morocco
+16,"Edinburgh, Scotland",9/5/2024,9/12/2024,7.0,James MacKenzie,32.0,Male,Scottish,Hotel,900,Train,150,900.0,150.0,1050.0,2024-09-05,2024-09-12,7.0,32.0,2024,9,"Edinburgh, Scotland",Edinburgh,Scotland
+17,Paris,9/1/2023,9/10/2023,9.0,Sarah Johnson,30.0,Female,American,Hotel,$900 ,Plane,$400 ,900.0,400.0,1300.0,2023-09-01,2023-09-10,9.0,30.0,2023,9,"Paris, France",Paris,France
+18,Bali,8/15/2023,8/25/2023,10.0,Michael Chang,28.0,Male,Chinese,Resort,"$1,500 ",Plane,$700 ,1500.0,700.0,2200.0,2023-08-15,2023-08-25,10.0,28.0,2023,8,"Bali, Indonesia",Bali,Indonesia
+19,London,7/22/2023,7/28/2023,6.0,Olivia Rodriguez,35.0,Female,British,Hotel,"$1,200 ",Train,$150 ,1200.0,150.0,1350.0,2023-07-22,2023-07-28,6.0,35.0,2023,7,"London, UK",London,UK
+20,Tokyo,10/5/2023,10/15/2023,10.0,Kenji Nakamura,45.0,Male,Japanese,Hotel,"$1,200 ",Plane,$800 ,1200.0,800.0,2000.0,2023-10-05,2023-10-15,10.0,45.0,2023,10,"Tokyo, Japan",Tokyo,Japan
+21,New York,11/20/2023,11/25/2023,5.0,Emily Lee,27.0,Female,American,Airbnb,$600 ,Bus,$100 ,600.0,100.0,700.0,2023-11-20,2023-11-25,5.0,27.0,2023,11,"New York, USA",New York,USA
+22,Sydney,12/5/2023,12/12/2023,7.0,James Wilson,32.0,Male,Australian,Hotel,"$1,000 ",Plane,$600 ,1000.0,600.0,1600.0,2023-12-05,2023-12-12,7.0,32.0,2023,12,"Sydney, Australia",Sydney,Australia
+23,Rome,11/1/2023,11/8/2023,7.0,Sofia Russo,29.0,Female,Italian,Airbnb,$700 ,Train,$80 ,700.0,80.0,780.0,2023-11-01,2023-11-08,7.0,29.0,2023,11,"Rome, Italy",Rome,Italy
+24,Bangkok,9/15/2023,9/23/2023,8.0,Raj Patel,40.0,Male,Indian,Hostel,$400 ,Plane,$500 ,400.0,500.0,900.0,2023-09-15,2023-09-23,8.0,40.0,2023,9,"Bangkok, Thailand",Bangkok,Thailand
+25,Paris,12/22/2023,12/28/2023,6.0,Lily Nguyen,24.0,Female,Vietnamese,Hotel,"$1,400 ",Train,$100 ,1400.0,100.0,1500.0,2023-12-22,2023-12-28,6.0,24.0,2023,12,"Paris, France",Paris,France
+26,Hawaii,8/1/2023,8/10/2023,9.0,David Kim,34.0,Male,Korean,Resort,"$2,000 ",Plane,$800 ,2000.0,800.0,2800.0,2023-08-01,2023-08-10,9.0,34.0,2023,8,"Honolulu, USA",Honolulu,USA
+27,Barcelona,10/20/2023,10/28/2023,8.0,Maria Garcia,31.0,Female,Spanish,Hotel,"$1,100 ",Train,$150 ,1100.0,150.0,1250.0,2023-10-20,2023-10-28,8.0,31.0,2023,10,"Barcelona, Spain",Barcelona,Spain
+28,Japan,5/10/2022,5/18/2022,8.0,Alice Smith,30.0,Female,American,Hotel,$800 ,Plane,$500 ,800.0,500.0,1300.0,2022-05-10,2022-05-18,8.0,30.0,2022,5,Japan,Japan,Japan
+29,Thailand,6/15/2022,6/22/2022,7.0,Bob Johnson,45.0,Male,Canadian,Hostel,$200 ,Train,$150 ,200.0,150.0,350.0,2022-06-15,2022-06-22,7.0,45.0,2022,6,Thailand,Thailand,Thailand
+30,France,7/2/2022,7/11/2022,9.0,Charlie Lee,25.0,Male,Korean,Airbnb,$600 ,Car rental,$300 ,600.0,300.0,900.0,2022-07-02,2022-07-11,9.0,25.0,2022,7,France,France,France
+31,Australia,8/20/2022,9/2/2022,13.0,Emma Davis,28.0,Female,British,Hotel,"$1,000 ",Car rental,$500 ,1000.0,500.0,1500.0,2022-08-20,2022-09-02,13.0,28.0,2022,8,Australia,Australia,Australia
+32,Brazil,9/5/2022,9/14/2022,9.0,Olivia Martin,33.0,Female,Australian,Hostel,$150 ,Bus,$50 ,150.0,50.0,200.0,2022-09-05,2022-09-14,9.0,33.0,2022,9,Brazil,Brazil,Brazil
+33,Greece,10/12/2022,10/20/2022,8.0,Harry Wilson,20.0,Male,American,Airbnb,$400 ,Plane,$600 ,400.0,600.0,1000.0,2022-10-12,2022-10-20,8.0,20.0,2022,10,Greece,Greece,Greece
+34,Egypt,11/8/2022,11/15/2022,7.0,Sophia Lee,37.0,Female,Canadian,Hotel,$700 ,Train,$100 ,700.0,100.0,800.0,2022-11-08,2022-11-15,7.0,37.0,2022,11,Egypt,Egypt,Egypt
+35,Mexico,1/5/2023,1/15/2023,10.0,James Brown,42.0,Male,British,Airbnb,$500 ,Plane,$800 ,500.0,800.0,1300.0,2023-01-05,2023-01-15,10.0,42.0,2023,1,Mexico,Mexico,Mexico
+36,Italy,2/14/2023,2/20/2023,6.0,Mia Johnson,31.0,Female,American,Hostel,$180 ,Train,$120 ,180.0,120.0,300.0,2023-02-14,2023-02-20,6.0,31.0,2023,2,Italy,Italy,Italy
+37,Spain,3/23/2023,3/31/2023,8.0,William Davis,27.0,Male,Korean,Hotel,$900 ,Car rental,$400 ,900.0,400.0,1300.0,2023-03-23,2023-03-31,8.0,27.0,2023,3,Spain,Spain,Spain
+38,Canada,4/19/2023,4/26/2023,7.0,Amelia Brown,38.0,Female,Australian,Airbnb,$350 ,Bus,$75 ,350.0,75.0,425.0,2023-04-19,2023-04-26,7.0,38.0,2023,4,Canada,Canada,Canada
+39,"Paris, France",6/12/2022,6/19/2022,7.0,Mia Johnson,25.0,Female,American,Hotel,1400,Plane,600,1400.0,600.0,2000.0,2022-06-12,2022-06-19,7.0,25.0,2022,6,"Paris, France",Paris,France
+40,"Sydney, Australia",1/2/2023,1/9/2023,7.0,Adam Lee,33.0,Male,Canadian,Airbnb,800,Train,150,800.0,150.0,950.0,2023-01-02,2023-01-09,7.0,33.0,2023,1,"Sydney, Australia",Sydney,Australia
+41,"Tokyo, Japan",12/10/2022,12/18/2022,8.0,Sarah Wong,28.0,Female,Chinese,Hostel,500,Plane,900,500.0,900.0,1400.0,2022-12-10,2022-12-18,8.0,28.0,2022,12,"Tokyo, Japan",Tokyo,Japan
+42,"Cancun, Mexico",7/1/2023,7/8/2023,7.0,John Smith,45.0,Male,American,Resort,2200,Plane,800,2200.0,800.0,3000.0,2023-07-01,2023-07-08,7.0,45.0,2023,7,"Cancun, Mexico",Cancun,Mexico
+43,"Rio de Janeiro, Brazil",11/20/2022,11/27/2022,7.0,Maria Silva,30.0,Female,Brazilian,Hotel,1200,Plane,700,1200.0,700.0,1900.0,2022-11-20,2022-11-27,7.0,30.0,2022,11,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil
+44,"London, UK",3/5/2023,3/12/2023,7.0,Peter Brown,55.0,Male,British,Airbnb,900,Train,100,900.0,100.0,1000.0,2023-03-05,2023-03-12,7.0,55.0,2023,3,"London, UK",London,UK
+45,"Barcelona, Spain",8/18/2023,8/25/2023,7.0,Emma Garcia,27.0,Female,Spanish,Hostel,600,Plane,600,600.0,600.0,1200.0,2023-08-18,2023-08-25,7.0,27.0,2023,8,"Barcelona, Spain",Barcelona,Spain
+46,"New York City, USA",9/15/2022,9/22/2022,7.0,Michael Davis,41.0,Male,American,Hotel,1500,Plane,500,1500.0,500.0,2000.0,2022-09-15,2022-09-22,7.0,41.0,2022,9,"New York, USA",New York,USA
+47,"Bangkok, Thailand",5/1/2023,5/7/2023,6.0,Nina Patel,29.0,Female,Indian,Airbnb,500,Bus,50,500.0,50.0,550.0,2023-05-01,2023-05-07,6.0,29.0,2023,5,"Bangkok, Thailand",Bangkok,Thailand
+48,"Vancouver, Canada",7/10/2022,7/17/2022,7.0,Kevin Kim,24.0,Male,Korean,Hostel,400,Train,150,400.0,150.0,550.0,2022-07-10,2022-07-17,7.0,24.0,2022,7,"Vancouver, Canada",Vancouver,Canada
+49,"Amsterdam, Netherlands",6/20/2023,6/28/2023,8.0,Laura van den Berg,31.0,Female,Dutch,Hotel,1100,Plane,700,1100.0,700.0,1800.0,2023-06-20,2023-06-28,8.0,31.0,2023,6,"Amsterdam, Netherlands",Amsterdam,Netherlands
+50,"Paris, France",8/15/2023,8/22/2023,7.0,Jennifer Nguyen,31.0,Female,Canadian,Hotel,"$1,200 ",Train,$300 ,1200.0,300.0,1500.0,2023-08-15,2023-08-22,7.0,31.0,2023,8,"Paris, France",Paris,France
+51,"Tokyo, Japan",10/10/2023,10/20/2023,10.0,David Kim,25.0,Male,American,Hostel,$500 ,Bus,$100 ,500.0,100.0,600.0,2023-10-10,2023-10-20,10.0,25.0,2023,10,"Tokyo, Japan",Tokyo,Japan
+52,"Sydney, AUS",11/5/2023,11/12/2023,7.0,Rachel Lee,27.0,Female,South Korean,Airbnb,$900 ,Car rental,$200 ,900.0,200.0,1100.0,2023-11-05,2023-11-12,7.0,27.0,2023,11,"Sydney, Australia",Sydney,Australia
+53,"New York, USA",12/24/2023,12/31/2023,7.0,Jessica Wong,28.0,Female,Canadian,Hotel,"$1,400 ",Flight,$800 ,1400.0,800.0,2200.0,2023-12-24,2023-12-31,7.0,28.0,2023,12,"New York, USA",New York,USA
+54,"Rio de Janeiro, Brazil",1/15/2024,1/24/2024,9.0,Felipe Almeida,30.0,Male,Brazilian,Airbnb,$800 ,Train,$150 ,800.0,150.0,950.0,2024-01-15,2024-01-24,9.0,30.0,2024,1,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil
+55,"Bangkok, Thailand",2/1/2024,2/9/2024,8.0,Nisa Patel,23.0,Female,Indian,Hostel,$400 ,Bus,$50 ,400.0,50.0,450.0,2024-02-01,2024-02-09,8.0,23.0,2024,2,"Bangkok, Thailand",Bangkok,Thailand
+56,"London, UK",3/15/2024,3/23/2024,8.0,Ben Smith,35.0,Male,British,Hotel,"$1,000 ",Train,$200 ,1000.0,200.0,1200.0,2024-03-15,2024-03-23,8.0,35.0,2024,3,"London, UK",London,UK
+57,"Barcelona, Spain",4/5/2024,4/13/2024,8.0,Laura Gomez,29.0,Female,Spanish,Airbnb,$700 ,Car rental,$250 ,700.0,250.0,950.0,2024-04-05,2024-04-13,8.0,29.0,2024,4,"Barcelona, Spain",Barcelona,Spain
+58,"Seoul, South Korea",5/10/2024,5/18/2024,8.0,Park Min Woo,27.0,Male,South Korean,Hostel,$500 ,Subway,$20 ,500.0,20.0,520.0,2024-05-10,2024-05-18,8.0,27.0,2024,5,"Seoul, South Korea",Seoul,South Korea
+59,"Los Angeles, USA",6/20/2024,6/27/2024,7.0,Michael Chen,26.0,Male,Chinese,Hotel,"$1,200 ",Car rental,$300 ,1200.0,300.0,1500.0,2024-06-20,2024-06-27,7.0,26.0,2024,6,"Los Angeles, USA",Los Angeles,USA
+60,"Rome, Italy",7/15/2024,7/23/2024,8.0,Sofia Rossi,33.0,Female,Italian,Airbnb,$800 ,Train,$100 ,800.0,100.0,900.0,2024-07-15,2024-07-23,8.0,33.0,2024,7,"Rome, Italy",Rome,Italy
+61,Paris,7/12/2022,7/18/2022,6.0,Rachel Sanders,35.0,Female,American,Hotel,1200,Plane,800,1200.0,800.0,2000.0,2022-07-12,2022-07-18,6.0,35.0,2022,7,"Paris, France",Paris,France
+62,Tokyo,9/3/2022,9/10/2022,7.0,Kenji Nakamura,28.0,Male,Japanese,Hostel,400,Train,300,400.0,300.0,700.0,2022-09-03,2022-09-10,7.0,28.0,2022,9,"Tokyo, Japan",Tokyo,Japan
+63,Cape Town,1/7/2023,1/16/2023,9.0,Emily Watson,29.0,Female,British,Vacation rental,800,Car rental,200,800.0,200.0,1000.0,2023-01-07,2023-01-16,9.0,29.0,2023,1,"Cape Town, South Africa",Cape Town,South Africa
+64,Sydney,6/23/2023,6/29/2023,6.0,David Lee,43.0,Male,Australian,Hotel,1500,Plane,1200,1500.0,1200.0,2700.0,2023-06-23,2023-06-29,6.0,43.0,2023,6,"Sydney, Australia",Sydney,Australia
+65,Barcelona,8/18/2023,8/25/2023,7.0,Ana Rodriguez,31.0,Female,Spanish,Vacation rental,900,Plane,700,900.0,700.0,1600.0,2023-08-18,2023-08-25,7.0,31.0,2023,8,"Barcelona, Spain",Barcelona,Spain
+66,Bali,2/1/2024,2/8/2024,7.0,Tom Wilson,27.0,Male,American,Resort,2200,Plane,1000,2200.0,1000.0,3200.0,2024-02-01,2024-02-08,7.0,27.0,2024,2,"Bali, Indonesia",Bali,Indonesia
+67,Paris,5/6/2024,5/12/2024,6.0,Olivia Green,39.0,Female,French,Hotel,1100,Train,200,1100.0,200.0,1300.0,2024-05-06,2024-05-12,6.0,39.0,2024,5,"Paris, France",Paris,France
+68,New York,7/20/2024,7/26/2024,6.0,James Chen,25.0,Male,American,Vacation rental,1000,Plane,800,1000.0,800.0,1800.0,2024-07-20,2024-07-26,6.0,25.0,2024,7,"New York, USA",New York,USA
+69,Bangkok,9/8/2024,9/16/2024,8.0,Lila Patel,33.0,Female,Indian,Hostel,300,Plane,700,300.0,700.0,1000.0,2024-09-08,2024-09-16,8.0,33.0,2024,9,"Bangkok, Thailand",Bangkok,Thailand
+70,Rome,2/14/2025,2/20/2025,6.0,Marco Rossi,41.0,Male,Italian,Hotel,1300,Train,100,1300.0,100.0,1400.0,2025-02-14,2025-02-20,6.0,41.0,2025,2,"Rome, Italy",Rome,Italy
+71,Bali,5/21/2025,5/29/2025,8.0,Sarah Brown,37.0,Female,British,Resort,1800,Plane,1000,1800.0,1000.0,2800.0,2025-05-21,2025-05-29,8.0,37.0,2025,5,"Bali, Indonesia",Bali,Indonesia
+73,"Bali, Indonesia",8/5/2022,8/12/2022,7.0,Sarah Lee,35.0,Female,South Korean,Resort,500 USD,Plane,800 USD,500.0,800.0,1300.0,2022-08-05,2022-08-12,7.0,35.0,2022,8,"Bali, Indonesia",Bali,Indonesia
+74,"Tokyo, Japan",1/1/2023,1/9/2023,8.0,Alex Kim,29.0,Male,American,Hotel,1000 USD,Train,200 USD,1000.0,200.0,1200.0,2023-01-01,2023-01-09,8.0,29.0,2023,1,"Tokyo, Japan",Tokyo,Japan
+75,"Cancun, Mexico",4/15/2023,4/22/2023,7.0,Maria Hernandez,42.0,Female,Mexican,Resort,800 USD,Plane,500 USD,800.0,500.0,1300.0,2023-04-15,2023-04-22,7.0,42.0,2023,4,"Cancun, Mexico",Cancun,Mexico
+76,"Paris, France",6/7/2023,6/14/2023,7.0,John Smith,46.0,Male,British,Hotel,1200 USD,Plane,700 USD,1200.0,700.0,1900.0,2023-06-07,2023-06-14,7.0,46.0,2023,6,"Paris, France",Paris,France
+77,"Cape Town, SA",9/1/2023,9/10/2023,9.0,Mark Johnson,31.0,Male,South African,Guesthouse,400 USD,Car,300 USD,400.0,300.0,700.0,2023-09-01,2023-09-10,9.0,31.0,2023,9,"Cape Town, South Africa",Cape Town,South Africa
+78,"Bali, Indonesia",11/12/2023,11/19/2023,7.0,Amanda Chen,25.0,Female,Taiwanese,Resort,600 USD,Plane,700 USD,600.0,700.0,1300.0,2023-11-12,2023-11-19,7.0,25.0,2023,11,"Bali, Indonesia",Bali,Indonesia
+79,"Sydney, Aus",2/5/2024,2/12/2024,7.0,David Lee,38.0,Male,Australian,Hotel,900 USD,Plane,600 USD,900.0,600.0,1500.0,2024-02-05,2024-02-12,7.0,38.0,2024,2,"Sydney, Australia",Sydney,Australia
+80,"Bangkok, Thai",5/15/2024,5/22/2024,7.0,Nana Kwon,27.0,Female,Korean,Hotel,400 USD,Plane,400 USD,400.0,400.0,800.0,2024-05-15,2024-05-22,7.0,27.0,2024,5,"Bangkok, Thailand",Bangkok,Thailand
+81,"New York, USA",8/20/2024,8/27/2024,7.0,Tom Hanks,60.0,Male,American,Hotel,1500 USD,Plane,1000 USD,1500.0,1000.0,2500.0,2024-08-20,2024-08-27,7.0,60.0,2024,8,"New York, USA",New York,USA
+82,"Phuket, Thai",1/1/2025,1/8/2025,7.0,Emma Watson,32.0,Female,British,Resort,700 USD,Plane,800 USD,700.0,800.0,1500.0,2025-01-01,2025-01-08,7.0,32.0,2025,1,"Phuket, Thailand",Phuket,Thailand
+84,Paris,6/15/2021,6/20/2021,6.0,John Smith,35.0,Male,American,Hotel,800 USD,Plane,500 USD,800.0,500.0,1300.0,2021-06-15,2021-06-20,6.0,35.0,2021,6,"Paris, France",Paris,France
+85,Tokyo,7/1/2021,7/10/2021,10.0,Sarah Lee,28.0,Female,Korean,Airbnb,500 USD,Train,300 USD,500.0,300.0,800.0,2021-07-01,2021-07-10,10.0,28.0,2021,7,"Tokyo, Japan",Tokyo,Japan
+86,Bali,8/10/2021,8/20/2021,11.0,Maria Garcia,42.0,Female,Spanish,Resort,1200 USD,Plane,700 USD,1200.0,700.0,1900.0,2021-08-10,2021-08-20,11.0,42.0,2021,8,"Bali, Indonesia",Bali,Indonesia
+87,Sydney,9/1/2021,9/10/2021,9.0,David Lee,45.0,Male,Australian,Hotel,900 USD,Plane,600 USD,900.0,600.0,1500.0,2021-09-01,2021-09-10,9.0,45.0,2021,9,"Sydney, Australia",Sydney,Australia
+88,New York,10/15/2021,10/20/2021,6.0,Emily Davis,31.0,Female,American,Airbnb,700 USD,Car rental,200 USD,700.0,200.0,900.0,2021-10-15,2021-10-20,6.0,31.0,2021,10,"New York, USA",New York,USA
+89,London,11/20/2021,11/30/2021,11.0,James Wilson,29.0,Male,British,Hostel,300 USD,Plane,400 USD,300.0,400.0,700.0,2021-11-20,2021-11-30,11.0,29.0,2021,11,"London, UK",London,UK
+90,Dubai,1/1/2022,1/8/2022,8.0,Fatima Ahmed,24.0,Female,Emirati,Hotel,1000 USD,Plane,800 USD,1000.0,800.0,1800.0,2022-01-01,2022-01-08,8.0,24.0,2022,1,"Dubai, UAE",Dubai,UAE
+91,Bangkok,2/14/2022,2/20/2022,7.0,Liam Nguyen,26.0,Male,Vietnamese,Airbnb,400 USD,Train,100 USD,400.0,100.0,500.0,2022-02-14,2022-02-20,7.0,26.0,2022,2,"Bangkok, Thailand",Bangkok,Thailand
+92,Rome,3/10/2022,3/20/2022,11.0,Giulia Rossi,30.0,Female,Italian,Hostel,200 USD,Plane,350 USD,200.0,350.0,550.0,2022-03-10,2022-03-20,11.0,30.0,2022,3,"Rome, Italy",Rome,Italy
+93,Bali,4/15/2022,4/25/2022,11.0,Putra Wijaya,33.0,Male,Indonesian,Villa,1500 USD,Car rental,300 USD,1500.0,300.0,1800.0,2022-04-15,2022-04-25,11.0,33.0,2022,4,"Bali, Indonesia",Bali,Indonesia
+94,Seoul,5/1/2022,5/10/2022,10.0,Kim Min-ji,27.0,Female,Korean,Hotel,800 USD,Train,150 USD,800.0,150.0,950.0,2022-05-01,2022-05-10,10.0,27.0,2022,5,"Seoul, South Korea",Seoul,South Korea
+95,Paris,6/15/2022,6/20/2022,5.0,John Smith,35.0,Male,USA,Hotel,$500 ,Plane,$800 ,500.0,800.0,1300.0,2022-06-15,2022-06-20,5.0,35.0,2022,6,"Paris, France",Paris,France
+96,Tokyo,9/1/2022,9/10/2022,9.0,Emily Johnson,28.0,Female,Canada,Airbnb,$400 ,Train,$200 ,400.0,200.0,600.0,2022-09-01,2022-09-10,9.0,28.0,2022,9,"Tokyo, Japan",Tokyo,Japan
+97,Sydney,11/23/2022,12/2/2022,9.0,David Lee,45.0,Male,South Korea,Hostel,$200 ,Plane,"$1,200 ",200.0,1200.0,1400.0,2022-11-23,2022-12-02,9.0,45.0,2022,11,"Sydney, Australia",Sydney,Australia
+98,London,2/14/2023,2/19/2023,5.0,Sarah Brown,37.0,Female,UK,Hotel,$600 ,Plane,$700 ,600.0,700.0,1300.0,2023-02-14,2023-02-19,5.0,37.0,2023,2,"London, UK",London,UK
+99,New York,5/8/2023,5/14/2023,6.0,Michael Wong,50.0,Male,China,Airbnb,$800 ,Car rental,$300 ,800.0,300.0,1100.0,2023-05-08,2023-05-14,6.0,50.0,2023,5,"New York, USA",New York,USA
+100,Rome,8/20/2023,8/27/2023,7.0,Jessica Chen,31.0,Female,Taiwan,Hotel,$700 ,Plane,$900 ,700.0,900.0,1600.0,2023-08-20,2023-08-27,7.0,31.0,2023,8,"Rome, Italy",Rome,Italy
+101,Bangkok,11/12/2023,11/20/2023,8.0,Ken Tanaka,42.0,Male,Japan,Hostel,$300 ,Train,$100 ,300.0,100.0,400.0,2023-11-12,2023-11-20,8.0,42.0,2023,11,"Bangkok, Thailand",Bangkok,Thailand
+102,Cape Town,1/6/2024,1/14/2024,8.0,Maria Garcia,27.0,Female,Spain,Airbnb,$500 ,Plane,"$1,500 ",500.0,1500.0,2000.0,2024-01-06,2024-01-14,8.0,27.0,2024,1,"Cape Town, South Africa",Cape Town,South Africa
+103,Rio de Janeiro,4/3/2024,4/10/2024,7.0,Rodrigo Oliveira,33.0,Male,Brazil,Hotel,$900 ,Car rental,$400 ,900.0,400.0,1300.0,2024-04-03,2024-04-10,7.0,33.0,2024,4,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil
+104,Bali,7/22/2024,7/28/2024,6.0,Olivia Kim,29.0,Female,South Korea,Villa,"$1,200 ",Plane,"$1,000 ",1200.0,1000.0,2200.0,2024-07-22,2024-07-28,6.0,29.0,2024,7,"Bali, Indonesia",Bali,Indonesia
+105,Amsterdam,10/10/2024,10/17/2024,7.0,Robert Mueller,41.0,Male,Germany,Hotel,$600 ,Train,$150 ,600.0,150.0,750.0,2024-10-10,2024-10-17,7.0,41.0,2024,10,"Amsterdam, Netherlands",Amsterdam,Netherlands
+106,Paris,5/15/2022,5/20/2022,5.0,John Smith,35.0,Male,USA,Hotel,1000,Plane,800,1000.0,800.0,1800.0,2022-05-15,2022-05-20,5.0,35.0,2022,5,"Paris, France",Paris,France
+107,Tokyo,9/1/2022,9/10/2022,9.0,Sarah Lee,28.0,Female,South Korea,Airbnb,800,Train,500,800.0,500.0,1300.0,2022-09-01,2022-09-10,9.0,28.0,2022,9,"Tokyo, Japan",Tokyo,Japan
+108,New York,6/20/2022,6/25/2022,5.0,Michael Wong,42.0,Male,Hong Kong,Hotel,1200,Car rental,200,1200.0,200.0,1400.0,2022-06-20,2022-06-25,5.0,42.0,2022,6,"New York, USA",New York,USA
+109,Bali,8/12/2022,8/20/2022,8.0,Lisa Chen,30.0,Female,Taiwan,Resort,1500,Plane,1200,1500.0,1200.0,2700.0,2022-08-12,2022-08-20,8.0,30.0,2022,8,"Bali, Indonesia",Bali,Indonesia
+110,Sydney,7/1/2022,7/10/2022,9.0,David Kim,26.0,Male,Canada,Hostel,300,Plane,900,300.0,900.0,1200.0,2022-07-01,2022-07-10,9.0,26.0,2022,7,"Sydney, Australia",Sydney,Australia
+111,London,6/10/2022,6/15/2022,5.0,Emily Wong,38.0,Female,United Kingdom,Hotel,900,Train,150,900.0,150.0,1050.0,2022-06-10,2022-06-15,5.0,38.0,2022,6,"London, UK",London,UK
+112,Phuket,9/5/2022,9/12/2022,7.0,Mark Tan,45.0,Male,Singapore,Villa,2000,Plane,700,2000.0,700.0,2700.0,2022-09-05,2022-09-12,7.0,45.0,2022,9,"Phuket, Thailand",Phuket,Thailand
+113,Rome,5/1/2022,5/8/2022,7.0,Emma Lee,31.0,Female,Italy,Hotel,1100,Train,250,1100.0,250.0,1350.0,2022-05-01,2022-05-08,7.0,31.0,2022,5,"Rome, Italy",Rome,Italy
+114,Santorini,7/15/2022,7/22/2022,7.0,George Chen,27.0,Male,Greece,Airbnb,1000,Ferry,150,1000.0,150.0,1150.0,2022-07-15,2022-07-22,7.0,27.0,2022,7,Santorini,Santorini,Santorini
+115,Dubai,8/25/2022,8/30/2022,5.0,Sophia Kim,29.0,Female,United Arab Emirates,Hotel,1500,Car rental,300,1500.0,300.0,1800.0,2022-08-25,2022-08-30,5.0,29.0,2022,8,"Dubai, UAE",Dubai,UAE
+116,Phnom Penh,9/10/2022,9/15/2022,5.0,Alex Ng,33.0,Male,Cambodia,Hostel,200,Plane,500,200.0,500.0,700.0,2022-09-10,2022-09-15,5.0,33.0,2022,9,Phnom Penh,Phnom Penh,Phnom Penh
+117,"Tokyo, Japan",2/5/2022,2/14/2022,9.0,Alice Smith,32.0,Female,American,Hotel,1000,Plane,700,1000.0,700.0,1700.0,2022-02-05,2022-02-14,9.0,32.0,2022,2,"Tokyo, Japan",Tokyo,Japan
+118,"Paris, France",3/15/2022,3/22/2022,7.0,Bob Johnson,47.0,Male,Canadian,Hotel,1200,Train,500,1200.0,500.0,1700.0,2022-03-15,2022-03-22,7.0,47.0,2022,3,"Paris, France",Paris,France
+119,"Sydney, Aus",5/1/2022,5/12/2022,11.0,Cindy Chen,26.0,Female,Chinese,Airbnb,800,Plane,1000,800.0,1000.0,1800.0,2022-05-01,2022-05-12,11.0,26.0,2022,5,"Sydney, Australia",Sydney,Australia
+120,"Rome, Italy",6/10/2022,6/17/2022,7.0,David Lee,38.0,Male,Korean,Hotel,900,Train,400,900.0,400.0,1300.0,2022-06-10,2022-06-17,7.0,38.0,2022,6,"Rome, Italy",Rome,Italy
+121,"Bali, Indonesia",7/20/2022,7/30/2022,10.0,Emily Kim,29.0,Female,Korean,Hostel,500,Plane,800,500.0,800.0,1300.0,2022-07-20,2022-07-30,10.0,29.0,2022,7,"Bali, Indonesia",Bali,Indonesia
+122,"Cancun, Mexico",8/8/2022,8/16/2022,8.0,Frank Li,41.0,Male,American,Hotel,1300,Plane,600,1300.0,600.0,1900.0,2022-08-08,2022-08-16,8.0,41.0,2022,8,"Cancun, Mexico",Cancun,Mexico
+123,"Athens, Greece",9/20/2022,9/30/2022,10.0,Gina Lee,35.0,Female,Korean,Airbnb,700,Plane,900,700.0,900.0,1600.0,2022-09-20,2022-09-30,10.0,35.0,2022,9,"Athens, Greece",Athens,Greece
+124,"Tokyo, Japan",10/5/2022,10/13/2022,8.0,Henry Kim,24.0,Male,Korean,Hotel,1200,Plane,700,1200.0,700.0,1900.0,2022-10-05,2022-10-13,8.0,24.0,2022,10,"Tokyo, Japan",Tokyo,Japan
+125,"Sydney, Aus",11/11/2022,11/21/2022,10.0,Isabella Chen,30.0,Female,Chinese,Airbnb,900,Plane,1000,900.0,1000.0,1900.0,2022-11-11,2022-11-21,10.0,30.0,2022,11,"Sydney, Australia",Sydney,Australia
+126,"Paris, France",12/24/2022,1/1/2023,8.0,Jack Smith,28.0,Male,American,Hostel,400,Plane,700,400.0,700.0,1100.0,2022-12-24,2023-01-01,8.0,28.0,2022,12,"Paris, France",Paris,France
+127,"Bali, Indonesia",2/10/2023,2/18/2023,8.0,Katie Johnson,33.0,Female,Canadian,Hotel,800,Plane,800,800.0,800.0,1600.0,2023-02-10,2023-02-18,8.0,33.0,2023,2,"Bali, Indonesia",Bali,Indonesia
+129,"Paris, France",5/1/2023,5/7/2023,6.0,John Doe,35.0,Male,American,Hotel,5000,Airplane,2500,5000.0,2500.0,7500.0,2023-05-01,2023-05-07,6.0,35.0,2023,5,"Paris, France",Paris,France
+130,"Tokyo, Japan",5/15/2023,5/22/2023,7.0,Jane Smith,28.0,Female,British,Airbnb,7000,Train,1500,7000.0,1500.0,8500.0,2023-05-15,2023-05-22,7.0,28.0,2023,5,"Tokyo, Japan",Tokyo,Japan
+131,"Cape Town, South Africa",6/1/2023,6/10/2023,9.0,Michael Johnson,45.0,Male,South African,Hostel,3000,Car,2000,3000.0,2000.0,5000.0,2023-06-01,2023-06-10,9.0,45.0,2023,6,"Cape Town, South Africa",Cape Town,South Africa
+132,"Sydney, Australia",6/15/2023,6/21/2023,6.0,Sarah Lee,31.0,Female,Australian,Hotel,6000,Airplane,3000,6000.0,3000.0,9000.0,2023-06-15,2023-06-21,6.0,31.0,2023,6,"Sydney, Australia",Sydney,Australia
+133,"Rome, Italy",7/1/2023,7/8/2023,7.0,David Kim,42.0,Male,Korean,Airbnb,4000,Train,1500,4000.0,1500.0,5500.0,2023-07-01,2023-07-08,7.0,42.0,2023,7,"Rome, Italy",Rome,Italy
+134,"New York City, USA",7/15/2023,7/22/2023,7.0,Emily Davis,27.0,Female,American,Hotel,8000,Airplane,2500,8000.0,2500.0,10500.0,2023-07-15,2023-07-22,7.0,27.0,2023,7,"New York, USA",New York,USA
+135,"Rio de Janeiro, Brazil",8/1/2023,8/10/2023,9.0,Jose Perez,37.0,Male,Brazilian,Hostel,2500,Car,2000,2500.0,2000.0,4500.0,2023-08-01,2023-08-10,9.0,37.0,2023,8,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil
+136,"Vancouver, Canada",8/15/2023,8/21/2023,6.0,Emma Wilson,29.0,Female,Canadian,Hotel,5000,Airplane,3000,5000.0,3000.0,8000.0,2023-08-15,2023-08-21,6.0,29.0,2023,8,"Vancouver, Canada",Vancouver,Canada
+137,"Bangkok, Thailand",9/1/2023,9/8/2023,7.0,Ryan Chen,34.0,Male,Chinese,Hostel,2000,Train,1000,2000.0,1000.0,3000.0,2023-09-01,2023-09-08,7.0,34.0,2023,9,"Bangkok, Thailand",Bangkok,Thailand
+138,"Barcelona, Spain",9/15/2023,9/22/2023,7.0,Sofia Rodriguez,25.0,Female,Spanish,Airbnb,6000,Airplane,2500,6000.0,2500.0,8500.0,2023-09-15,2023-09-22,7.0,25.0,2023,9,"Barcelona, Spain",Barcelona,Spain
+139,"Auckland, New Zealand",10/1/2023,10/8/2023,7.0,William Brown,39.0,Male,New Zealander,Hotel,7000,Train,2500,7000.0,2500.0,9500.0,2023-10-01,2023-10-08,7.0,39.0,2023,10,"Auckland, New Zealand",Auckland,New Zealand

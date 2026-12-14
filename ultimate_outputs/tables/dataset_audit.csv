@@ -1,0 +1,7 @@
+Dataset,Rows,Columns,Missing Cells,Duplicate Rows
+Travel details dataset.csv,139,13,26,0
+holidify.csv,71,5,0,0
+tourism_with_id.csv,437,13,669,0
+tourism_rating.csv,10000,3,0,79
+user.csv,300,3,0,0
+package_tourism.csv,100,7,95,0
