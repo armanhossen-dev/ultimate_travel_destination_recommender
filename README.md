@@ -14,6 +14,9 @@
 - `IEEE_Presentation_Travel_Recommender.pptx` — 12-slide pure-white IEEE standard presentation.
 - `IEEE_Research_Paper_Travel_Recommender.docx` & `.tex` — Two-column IEEE research paper.
 - `ultimate_outputs/` — Generated `unified_destinations.csv`, `figures/`, and `tables/`.
+---
+
+[ColabFile](https://colab.research.google.com/drive/1LgulspEIVyG4ygklPgYawVRHDNO5FkdO?usp=sharing)
 
 ---
 
